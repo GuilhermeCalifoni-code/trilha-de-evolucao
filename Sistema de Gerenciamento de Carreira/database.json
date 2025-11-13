@@ -1,0 +1,13 @@
+[
+    {
+        "name": "Guilherme",
+        "work_area": "Data Science",
+        "age": 18,
+        "password": "1234",
+        "technical_competencies": [
+            "Python",
+            "Pandas"
+        ],
+        "behavioral_skills": []
+    }
+]
