@@ -1,4 +1,5 @@
 Sistema de Gerenciamento de Carreira
+
 Este é um projeto de console em Python que simula um sistema de gerenciamento de carreira e aprendizado. Usuários podem se cadastrar, definir sua área de atuação (ex: back-end, front-end) e registrar suas competências técnicas e comportamentais.
 
 O sistema então fornece trilhas de aprendizado personalizadas, indicando quais habilidades faltam para completar a formação naquela área, além de sugerir aprimoramentos em habilidades comportamentais.
